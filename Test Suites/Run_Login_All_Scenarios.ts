@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Run_Login_All_Scenarios</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>3</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>da2723ea-7860-4ff8-8b94-093707d2ffe6</testSuiteGuid>
+   <testCaseLink>
+      <guid>0b59cb16-e339-415d-9026-667b20c618ed</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <iterationNameVariable>
+         <defaultValue>''</defaultValue>
+         <description></description>
+         <id>74ef5f49-b270-4ce7-bc22-b2cd2d71687b</id>
+         <masked>false</masked>
+         <name>var_email</name>
+      </iterationNameVariable>
+      <testCaseId>Test Cases/Login_Happy_Path</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>539002d4-0bdd-45b3-8e9b-9a1ba500cb04</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/STC_Login_Data</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>539002d4-0bdd-45b3-8e9b-9a1ba500cb04</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Email</value>
+         <variableId>74ef5f49-b270-4ce7-bc22-b2cd2d71687b</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>539002d4-0bdd-45b3-8e9b-9a1ba500cb04</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Password</value>
+         <variableId>d2becc87-5513-4d4b-97d9-26871f4ef840</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>539002d4-0bdd-45b3-8e9b-9a1ba500cb04</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Scenario_Type</value>
+         <variableId>1fe14a88-796b-44e1-a74d-7146ebac41f4</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

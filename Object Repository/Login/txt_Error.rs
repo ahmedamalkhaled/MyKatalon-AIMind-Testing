@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_Error</name>
+   <tag></tag>
+   <elementGuidId>1ad5a4f6-91aa-400f-afa3-9edb9b24af9e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <type>Main</type>
+      <value>//*[contains(@class, 'error') or contains(@style, 'color: red') or contains(text(), 'cannot be empty') or contains(text(), 'Wrong Credentials')]</value>
+      <webElementGuid>90811549-afb6-40ce-a3de-a7590c37143b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
